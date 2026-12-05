@@ -1,0 +1,6 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+# Profil navigateur persistant : contient les cookies de session
+cimea_browser_profile/
